@@ -8,7 +8,7 @@ using std::cin, std::cout, std::vector, std::size_t;
 
 vector<int> merge(const vector<int>& left, const vector<int>& right) {
     vector<int> result;
-    result.reserve((left.size() + right.size()));
+    result.reserve(left.size() + right.size());
     
     size_t i {};
     size_t j {};
@@ -42,8 +42,8 @@ int main() {
     {
         cin >> arr[i];
     }
-    vector<int> sorted_arr {merge_sort(arr)};
-    for (size_t i = 0; i < n; ++i)
+    auto sorted_arr {merge_sort(arr)};
+    for (size_t i = 0; i < sorted_arr.size(); ++i)
     {
         cout << sorted_arr[i] << ' ';
     }
